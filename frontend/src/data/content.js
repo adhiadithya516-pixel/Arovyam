@@ -156,7 +156,7 @@ export const SERVICES = [
         id: "nutrition",
         icon: "Salad",
         title: "Clinical Nutrition",
-        body: "Individualised dietary guidance rooted in traditional Pathya principles and informed by your history, reports and daily routine â€” not a generic diet chart.",
+        body: "Individualised dietary guidance rooted in traditional Pathya principles and informed by your history, reports and daily routine  not a generic diet chart.",
     },
     {
         id: "yoga",
