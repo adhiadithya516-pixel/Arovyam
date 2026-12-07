@@ -168,7 +168,7 @@ export const SERVICES = [
         id: "naturopathy",
         icon: "Leaf",
         title: "Naturopathy Guidance",
-        body: "Naturopathy-based supportive care that works alongside your existing medical treatment â€” never as a replacement for it.",
+        body: "Naturopathy-based supportive care designed to complement your existing medical treatment and promote overall well-being.",
     },
     {
         id: "lifestyle",
